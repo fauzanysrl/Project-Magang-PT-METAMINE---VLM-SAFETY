@@ -36,25 +36,6 @@ Dataset telah melalui proses EDA & validasi (cek duplikasi, distribusi kelas, po
 | 7. Export Laporan Excel | Menyusun ringkasan kepatuhan & pelanggaran ke `.xlsx` | Memudahkan penyimpanan & analisis laporan K3 |
 | 8. Dashboard Streamlit | UI upload gambar/video, menampilkan hasil deteksi real-time | Pengalaman pengguna yang mudah dan visual |
 
-## Struktur Folder Project
-
-Project-Magang-PT-METAMINE---VLM-SAFETY/
-├─ modules/
-│ ├─ tracker_engine.py # Modul 1: Video Tracking (ByteTrack + YOLOv8)
-│ ├─ ocr_engine.py # Modul 2: EasyOCR + Majority Voting
-│ └─ report_exporter.py # Modul 3: Export Laporan Excel
-├─ outputs/
-│ ├─ tracked_videos/ # Video hasil tracking
-│ ├─ ocr_crops/ # Sampel crop ROI untuk OCR
-│ └─ reports/ # File Excel hasil rekap K3
-├─ results_colab_100e/ # Model YOLOv8 hasil training Colab (best.pt, metrik evaluasi)
-├─ notebook.ipynb # Notebook utama end-to-end (EDA s.d. Bab 12)
-├─ vlm_safety_dashboard.py # Streamlit UI utama ⚠️ (atau streamlit_app.py?)
-├─ requirements.txt
-├─ README.md
-└─ ...
-
-
 ## Tutorial Cara Menjalankan Project
 
 ### Prasyarat
