@@ -1,0 +1,3 @@
+{names: [Hardhat, Mask, NO-Hardhat, NO-Mask, NO-Safety Vest, Person, Safety Cone,
+    Safety Vest, machinery, vehicle], nc: 10, test: 'C:/VLM Safety/css-data\test',
+  train: 'C:/VLM Safety/css-data\train', val: 'C:/VLM Safety/css-data\valid'}

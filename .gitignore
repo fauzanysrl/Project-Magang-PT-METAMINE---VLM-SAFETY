@@ -1,0 +1,29 @@
+# Virtual Environment
+/.venv/
+/venv/
+/env/
+/ENV/
+*.env
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# Dataset (Huge image/label files)
+/css-data/
+*.cache
+
+# Root Training / Inference Runs & Outputs (Temporary local artifacts)
+/runs/
+/outputs/
+.ipynb_checkpoints/
+
+# OS / IDE generated files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
